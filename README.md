@@ -1,4 +1,6 @@
 # Insurance Policy & Claims Overview Dashboard
+<img width="1259" height="800" alt="image" src="https://github.com/user-attachments/assets/a0747ed6-9249-4c03-b7c0-69888278361f" />
+
 
 An interactive **Power BI dashboard** built to explore insurance policy performance, customer demographics, premium and coverage amounts, and claim activity. The project demonstrates an end-to-end Business Intelligence workflow using **Microsoft SQL Server** as the data source and **Power BI Desktop** for data modelling, analysis, and visualization.
 
@@ -62,16 +64,11 @@ The repository is intended to keep the source dataset, Power BI report, and supp
 ```text
 PowerBIInsurancePolicyAndClaimsOverviewDashboard/
 │
-├── data/
-│   └── InsuranceData.csv              # Source insurance dataset
+└── InsuranceData.csv              # Source insurance dataset
 │
-├── dashboard/
-│   └── InsuranceDashboard.pbix        # Power BI report file
+└── InsuranceDashboard.pbix        # Power BI report file
 │
-├── images/
-│   └── dashboard-preview.png           # Dashboard screenshot(s)
-│
-└── README.md                           # Project documentation
+└── README.md                      # Project documentation
 ```
 
 *File and folder names above describe the recommended project layout. Update them if your uploaded files use different names.*
